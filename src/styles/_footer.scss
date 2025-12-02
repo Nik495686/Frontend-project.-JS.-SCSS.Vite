@@ -1,0 +1,25 @@
+.footer {
+  padding: 24px 0;
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+  font-size: 14px;
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+  }
+
+  &__links {
+    margin-bottom: 8px;
+
+    .footer__link {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+
+  a {
+    color: inherit;
+  }
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WordPress intensive</title>
+
+  <!-- Fonts: Roboto 400 / 500 / 700 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Normalize -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__container">
+      <div class="header__logo">
+        <img src="/assets/icons/logo.png" alt="logo" class="header__logo-img" />
+        <span class="header__logo-text">WordPress интенсив</span>
+      </div>
+
+      <button class="header__burger" id="burger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="header__nav" id="nav">
+        <a class="header__link" href="#home">Главная</a>
+        <a class="header__link" href="#program">Программа</a>
+        <a class="header__link" href="#speakers">Спикеры</a>
+        <a class="header__link" href="#contacts">Контакты</a>
+        <button class="button header__theme-toggle" id="themeToggle">Тема</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PROMO -->
+  <section class="promo" id="home">
+    <div class="container promo__container">
+      <div class="logo">
+        <img src="/assets/icons/logo.png" alt="logo_img" class="logo__img">
+        <div class="logo__text">WordPress интенсив</div>
+      </div>
+
+      <h1 class="promo__title title">Создать свой сайт на WordPress</h1>
+
+      <div class="promo__slogan">
+        <h2 class="promo__big title_big">это просто!</h2>
+        <div class="promo__line"></div>
+      </div>
+
+      <h2 class="promo__subtitle title">Куда сложнее сделать это правильно!</h2>
+
+      <p class="promo__text">
+        Ежедневно в России появляется более 5 000 новых сайтов.
+        И только единицы из них становятся популярными и приносят ощутимую прибыль. В чем секрет?
+        В чем формула успеха? Узнайте на предстоящем двухдневном <span>БЕСПЛАТНОМ</span> интенсиве!
+      </p>
+
+      <button class="button promo__btn">Записаться на интенсив!</button>
+
+      <div class="promo__more more">
+        <div class="more__text">Узнать больше об интенсиве</div>
+        <img src="/assets/icons/down.png" alt="down" class="more__img">
+      </div>
+    </div>
+  </section>
+
+  <!-- WAITING -->
+  <section class="waiting" id="program">
+    <div class="container">
+      <h2 class="waiting__header">Что вас ждет в нашем интенсиве?</h2>
+      <div class="waiting__divider"></div>
+      <div class="waiting__subheader">2 бесплатных полноценных обучающих вебинара, где:</div>
+
+      <div class="waiting__wrapper">
+        <article class="waiting__item">
+          <img src="/assets/img/waiting/waiting_1.png" alt="" class="waiting__img">
+          <p class="waiting__desc">Всего за два бесплатных вебинара мы научим вас, как создать свой сайт на WordPress.</p>
+        </article>
+
+        <article class="waiting__item">
+          <img src="/assets/img/waiting/waiting_2.png" alt="" class="waiting__img">
+          <p class="waiting__desc">Покажем, как правильно оптимизировать сайт и сделать его привлекательным для поисковых систем.</p>
+        </article>
+
+        <article class="waiting__item">
+          <img src="/assets/img/waiting/waiting_3.png" alt="" class="waiting__img">
+          <p class="waiting__desc">Вы узнаете, что такое «хорошая индексация», «высокая посещаемость» и как добиться этих показателей.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPTIMIZATION -->
+  <section class="optimization">
+    <div class="container">
+      <div class="optimization__content">
+        <div class="optimization__text-block">
+          <h2 class="optimization__header">Что такое оптимизация и зачем она нужна?</h2>
+          <p class="optimization__text">
+            Ежедневно в России появляется более 5 000 новых сайтов.
+            И только единицы из них становятся популярными и приносят ощутимую прибыль. В чем секрет?
+            В чем формула успеха? Узнайте на предстоящем двухдневном
+            <span>БЕСПЛАТНОМ интенсиве — и узнайте, как вывести свой сайт в лидеры!</span>
+          </p>
+        </div>
+        <img src="/assets/img/bg/woman_bg.png" alt="" class="optimization__img">
+      </div>
+    </div>
+  </section>
+
+  <!-- FINISH -->
+  <section class="finish" id="speakers">
+    <div class="container">
+      <h2 class="finish__header">По окончании обучения Вы сможете!</h2>
+      <div class="finish__divider"></div>
+
+      <div class="finish__wrapper">
+        <div class="finish__item">
+          <div class="finish__round"><img src="/assets/icons/finish/finish_icon_1.png" alt=""></div>
+          <p class="finish__desc">Создать свой сайт или блог</p>
+        </div>
+
+        <div class="finish__item">
+          <div class="finish__round"><img src="/assets/icons/finish/finish_icon_2.png" alt=""></div>
+          <p class="finish__desc">Правильно его оптимизировать</p>
+        </div>
+
+        <div class="finish__item">
+          <div class="finish__round"><img src="/assets/icons/finish/finish_icon_3.png" alt=""></div>
+          <p class="finish__desc">Обеспечить ему рост в ТОП</p>
+        </div>
+
+        <div class="finish__item">
+          <div class="finish__round"><img src="/assets/icons/finish/finish_icon_4.png" alt=""></div>
+          <p class="finish__desc">Достигнуть стабильного прироста посетителей</p>
+        </div>
+
+        <div class="finish__item">
+          <div class="finish__round"><img src="/assets/icons/finish/finish_icon_5.png" alt=""></div>
+          <p class="finish__desc">Получать ощутимую прибыль</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFT -->
+  <section class="gift">
+    <div class="container">
+      <div class="gift__wrapper">
+        <img src="/assets/icons/Gift.png" alt="" class="gift__img">
+        <p class="gift__text">Для всех участников интенсива предусмотрены бонусы и подарки...</p>
+        <button class="button gift__btn">Записаться на интенсив!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VEBINAR -->
+  <section class="vebinar">
+    <div class="container">
+      <div class="vebinar__wrapper">
+        <img src="/assets/img/fist_webinar/first.png" alt="" class="vebinar__img">
+        <div class="vebinar__date">Первый вебинар состоится:</div>
+        <div class="vebinar__title">Успейте записаться, количество мест ограничено!</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__container">
+      <div class="footer__info">
+        <div class="footer__links">
+          <a href="#" class="footer__link">Служба поддержки</a> |
+          <a href="#" class="footer__link">Политика конфиденциальности</a>
+        </div>
+        <div class="footer__phone">Позвоните нам <a href="tel:+88005550121">8-800-555-01-21</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- main JS -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
